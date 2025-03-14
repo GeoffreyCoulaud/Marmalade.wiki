@@ -1,5 +1,3 @@
-# Setting up a local development environment
-
 Marmalade is supposed to be run as a flatpak.  
 To build the project, the simplest is to use `GNOME Builder`.
 

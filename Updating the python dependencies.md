@@ -1,5 +1,3 @@
-# Updating the python dependencies
-
 1. Update `requirements.txt` with the runtime dependencies 
 2. Update `requirements.dev.txt` with the dev dependencies
 3. Create a virtual environment, and install the dependencies
