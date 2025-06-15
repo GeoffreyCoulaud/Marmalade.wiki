@@ -17,10 +17,12 @@ chmod u+x flatpak-pip-generator
 mv flatpak-pip-generator ~/.local/bin
 ```
 
-5. Update the flatpak manifest with the new python dependencies
-
-:information_source: Please note that the version of the SDK should correspond to the main manifest.
+5. Update the flatpak manifest with the new python dependencies  
+Note that the sdk version is taken from the main manifest, so update that if necessary 
 
 ```sh
-flatpak-pip-generator --runtime='runtime/org.gnome.Sdk/x86_64/48' --requirements-file=requirements.txt --output=python-requirements.json
+flatpak-pip-generator \
+  --runtime=$(jq -r '"\(.sdk)/\(.["runtime-version"])"') \
+  --requirements-file=requirements.txt \
+  --output=python3-requirements.json
 ```
