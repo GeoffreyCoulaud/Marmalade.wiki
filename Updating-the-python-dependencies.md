@@ -17,3 +17,8 @@ pipx run flatpak-pip-generator \
   --requirements-file=requirements.txt \
   --output=python3-requirements
 ```
+
+### On updating `openapi-python-client`
+
+Updating `openapi-python-client` may lead to different dependencies' versions being picked when generating the jellyfin client code.  
+When doing so, before cleaning up during [[Setting up a local development environment]], the poetry dependencies should be reflected in Marmalade's `requirements.txt`.
