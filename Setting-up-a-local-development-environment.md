@@ -12,4 +12,4 @@ openapi-python-client \
     --output-path "src/jellyfin_openapi_client"
 ```
 
-2. In gnome builder, build and run the project## Setting up a local development environment
+2. In gnome builder, build and run the project
