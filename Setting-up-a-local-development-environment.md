@@ -9,7 +9,14 @@ openapi-python-client \
     generate \
     --overwrite \
     --path "data/jellyfin-openapi.json" \
-    --output-path "src/jellyfin_openapi_client"
+    --output-path "src/tmp"
 ```
 
-2. In gnome builder, build and run the project
+2. Move the generated code up, and clean up the unused boilerplate
+
+```sh
+mv src/tmp/jellyfin_api_client src/jellyfin_api_client
+rm -rf src/tmp
+```
+
+3. In gnome builder, build and run the project
