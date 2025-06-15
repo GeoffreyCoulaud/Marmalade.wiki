@@ -22,7 +22,7 @@ Note that the sdk version is taken from the main manifest, so update that if nec
 
 ```sh
 flatpak-pip-generator \
-  --runtime=$(jq -r '"\(.sdk)/\(.["runtime-version"])"') \
+  --runtime=$(jq -r '"\(.sdk)/\(.["runtime-version"])"' com.github.geoffreycoulaud.Marmalade.json) \
   --requirements-file=requirements.txt \
   --output=python3-requirements.json
 ```
